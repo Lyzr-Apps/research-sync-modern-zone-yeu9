@@ -1,0 +1,42 @@
+{
+  "agent_name": "Gmail Feedback Agent",
+  "agent_id": "699e8c1d53fa728c3a0c179e",
+  "description": "Retrieves and analyzes email threads containing user feedback, feature requests, and bug reports from Gmail. Summarizes long email chains and extracts sentiment.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "feedback_items": [
+      {
+        "source": "string",
+        "subject": "string",
+        "sender": "string",
+        "timestamp": "string",
+        "sentiment": "string",
+        "theme": "string",
+        "priority": "string",
+        "snippet": "string"
+      }
+    ],
+    "summary": "string",
+    "total_items": "number",
+    "channel": "string"
+  },
+  "example_response": {
+    "feedback_items": [
+      {
+        "source": "Gmail",
+        "subject": "Feature Request: Dark Mode Support",
+        "sender": "user@example.com",
+        "timestamp": "2026-02-19T09:15:00Z",
+        "sentiment": "neutral",
+        "theme": "Feature Request",
+        "priority": "medium",
+        "snippet": "Would love to see dark mode added to the application for better accessibility"
+      }
+    ],
+    "summary": "Gmail feedback centered around feature requests and onboarding improvements",
+    "total_items": 1,
+    "channel": "Gmail"
+  }
+}

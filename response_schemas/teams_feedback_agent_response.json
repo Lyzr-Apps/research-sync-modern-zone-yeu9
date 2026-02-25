@@ -1,0 +1,40 @@
+{
+  "agent_name": "Teams Feedback Agent",
+  "agent_id": "699e8c1cc9b34476ada16777",
+  "description": "Fetches and processes relevant Microsoft Teams messages and conversations containing user feedback. Extracts key themes, sentiment, and actionable items from Teams discussions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "feedback_items": [
+      {
+        "source": "string",
+        "message": "string",
+        "sender": "string",
+        "timestamp": "string",
+        "sentiment": "string",
+        "theme": "string",
+        "priority": "string"
+      }
+    ],
+    "summary": "string",
+    "total_items": "number",
+    "channel": "string"
+  },
+  "example_response": {
+    "feedback_items": [
+      {
+        "source": "Microsoft Teams",
+        "message": "The new dashboard is great but loading times are too slow",
+        "sender": "Jane Smith",
+        "timestamp": "2026-02-20T14:30:00Z",
+        "sentiment": "negative",
+        "theme": "Performance",
+        "priority": "high"
+      }
+    ],
+    "summary": "Teams feedback focused on performance issues and UI improvements",
+    "total_items": 1,
+    "channel": "Microsoft Teams"
+  }
+}

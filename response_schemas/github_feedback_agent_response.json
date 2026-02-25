@@ -1,0 +1,44 @@
+{
+  "agent_name": "GitHub Feedback Agent",
+  "agent_id": "699e8c1da3d2e42e6173b3f3",
+  "description": "Pulls GitHub issues and comments related to user feedback, feature requests, and bug reports. Categorizes issues by type, severity, and theme.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "feedback_items": [
+      {
+        "source": "string",
+        "title": "string",
+        "author": "string",
+        "timestamp": "string",
+        "sentiment": "string",
+        "theme": "string",
+        "priority": "string",
+        "issue_type": "string",
+        "labels": "string"
+      }
+    ],
+    "summary": "string",
+    "total_items": "number",
+    "channel": "string"
+  },
+  "example_response": {
+    "feedback_items": [
+      {
+        "source": "GitHub",
+        "title": "API rate limiting causes data loss in batch operations",
+        "author": "dev-contributor",
+        "timestamp": "2026-02-18T16:45:00Z",
+        "sentiment": "negative",
+        "theme": "Bug Report",
+        "priority": "high",
+        "issue_type": "bug",
+        "labels": "bug, critical, api"
+      }
+    ],
+    "summary": "GitHub issues highlight API reliability concerns and feature enhancement requests",
+    "total_items": 1,
+    "channel": "GitHub"
+  }
+}

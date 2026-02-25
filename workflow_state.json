@@ -1,0 +1,59 @@
+{
+  "project": "User Research Assistant",
+  "architecture": "Manager-Subagent + Independent Agent (Hybrid)",
+  "agents": {
+    "teams_feedback_agent": {
+      "agent_id": "699e8c1cc9b34476ada16777",
+      "name": "Teams Feedback Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "tools": ["MICROSOFT_TEAMS_SEARCH_CHAT_MESSAGES"],
+      "managed_by": "699e8c44a70fc86b20305123"
+    },
+    "gmail_feedback_agent": {
+      "agent_id": "699e8c1d53fa728c3a0c179e",
+      "name": "Gmail Feedback Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "tools": ["GMAIL_FETCH_EMAILS", "GMAIL_GET_EMAIL"],
+      "managed_by": "699e8c44a70fc86b20305123"
+    },
+    "github_feedback_agent": {
+      "agent_id": "699e8c1da3d2e42e6173b3f3",
+      "name": "GitHub Feedback Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "tools": ["GITHUB_LIST_REPO_ISSUES", "GITHUB_GET_AN_ISSUE"],
+      "managed_by": "699e8c44a70fc86b20305123"
+    },
+    "research_coordinator": {
+      "agent_id": "699e8c44a70fc86b20305123",
+      "name": "Research Coordinator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "tools": [],
+      "managed_agents": [
+        "699e8c1cc9b34476ada16777",
+        "699e8c1d53fa728c3a0c179e",
+        "699e8c1da3d2e42e6173b3f3"
+      ]
+    },
+    "trend_report_agent": {
+      "agent_id": "699e8c44ac8d6040f5d0a5a2",
+      "name": "Trend Report Agent",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "tools": []
+    }
+  }
+}

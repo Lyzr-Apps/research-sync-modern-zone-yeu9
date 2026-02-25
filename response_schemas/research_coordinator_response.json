@@ -1,0 +1,100 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "699e8c44a70fc86b20305123",
+  "description": "Orchestrates the three feedback sub-agents, merges their outputs into a unified feedback analysis with cross-channel themes, sentiment overview, and priority recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "unified_analysis": {
+      "total_feedback_count": "number",
+      "channels_analyzed": [
+        "string"
+      ],
+      "date_range": "string",
+      "overall_sentiment": "string",
+      "key_themes": [
+        {
+          "theme": "string",
+          "count": "number",
+          "sentiment": "string",
+          "sources": [
+            "string"
+          ]
+        }
+      ],
+      "priority_recommendations": [
+        {
+          "recommendation": "string",
+          "evidence": "string",
+          "priority_level": "string",
+          "affected_channels": [
+            "string"
+          ]
+        }
+      ],
+      "sentiment_breakdown": {
+        "positive": "number",
+        "neutral": "number",
+        "negative": "number"
+      }
+    },
+    "channel_summaries": [
+      {
+        "channel": "string",
+        "item_count": "number",
+        "top_themes": [
+          "string"
+        ],
+        "sentiment": "string"
+      }
+    ],
+    "executive_summary": "string"
+  },
+  "example_response": {
+    "unified_analysis": {
+      "total_feedback_count": 0,
+      "channels_analyzed": [
+        "sample string"
+      ],
+      "date_range": "sample string",
+      "overall_sentiment": "sample string",
+      "key_themes": [
+        {
+          "theme": "sample string",
+          "count": 0,
+          "sentiment": "sample string",
+          "sources": [
+            "sample string"
+          ]
+        }
+      ],
+      "priority_recommendations": [
+        {
+          "recommendation": "sample string",
+          "evidence": "sample string",
+          "priority_level": "sample string",
+          "affected_channels": [
+            "sample string"
+          ]
+        }
+      ],
+      "sentiment_breakdown": {
+        "positive": 0,
+        "neutral": 0,
+        "negative": 0
+      }
+    },
+    "channel_summaries": [
+      {
+        "channel": "sample string",
+        "item_count": 0,
+        "top_themes": [
+          "sample string"
+        ],
+        "sentiment": "sample string"
+      }
+    ],
+    "executive_summary": "sample string"
+  }
+}
